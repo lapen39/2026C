@@ -35,7 +35,7 @@ void print_calendar(int month, int year){
 
 // 시작 요일 계산
 int getDay(int date, int month, int year){
-    int t[] = {4, 0, 0, 3, 5, 1, 3, 6, 2, 4, 0, 2};
+    int t[] = {0, 3, 2, 5, 0, 3, 5, 1, 4, 6, 2, 4};
     if (month < 3) year -= month;
 
     return (year + (year / 4) - (year / 100) + (year / 400) + t[month - 1] + date) % 7;
